@@ -1,6 +1,6 @@
 cask "clusage-menubar" do
-  version "0.10.0"
-  sha256 "f6ab5f800899ce8dcfac814a3503fd0f0cff4f64907c4834985679d94d0d36a5"
+  version "0.11.0"
+  sha256 "92bd3a6edfbda5af393eb645632952d07893ebb1b438dc0f2671c74cde44b6d3"
 
   url "https://github.com/mlg87/lcj/releases/download/clusage-menubar-v#{version}/ClusageMenubar-#{version}.dmg"
   name "Clusage"
